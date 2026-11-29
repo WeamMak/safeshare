@@ -2,6 +2,18 @@
 
 **SafeShare** is a project aiming to detect and redact sensitive information in real time before it is transmitted during screen sharing.
 
+## Build and run
+
+In WSL2 Ubuntu, use a C++20 compiler, CMake 3.20 or newer, and Ninja. Run these commands from the project root.
+
+```bash
+cmake -S . -B build -G Ninja
+cmake --build build
+./build/safeshare-preview
+```
+
+The program prints `SafeShare preview started.` and exits successfully.
+
 ## Problem
 Screen sharing can unintentionally expose passwords, API keys, personal information, and confidential data.
 
@@ -51,6 +63,6 @@ These are documentation-based references, not selected dependencies or tools ben
 7. Measure and optimize the complete system using reproducible accuracy, privacy, and runtime evaluations.
 
 ## Status
-Phase 1 is in progress. Task 1 (research and initial scope definition) is complete. The minimal build, synthetic samples, and frame viewer remain to be implemented.
+Phase 1 is in progress. Task 1 (research and initial scope definition) is complete. The minimal C++20 executable builds and runs. Synthetic samples and the frame viewer are still planned.
 
 *Architecture, implementation details, and measured results will be added as development progresses.*
